@@ -3,10 +3,9 @@ const RateSkill = ({ skillName = "", ratingScore = 0 }) => {
     <div>
       <p className="my-1 px-1">{skillName}</p>
       <div className="w-full bg-gray-200 rounded-full h-2.5">
-        <div
-          className={`bg-mainColor h-2.5 rounded-full transition-all duration-500 w-[${
-            ratingScore * 10
-          }%]`}
+       <div
+          className="bg-mainColor h-2.5 rounded-full transition-all duration-500"
+          style={{ width: `${ratingScore * 10}%` }}
         ></div>
       </div>
     </div>
